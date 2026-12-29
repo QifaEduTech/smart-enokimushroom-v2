@@ -1,0 +1,16 @@
+.venv/
+.runtime/
+env/
+runtime/
+models/*
+__pycache__/
+.pytest_cache/
+.npm-cache/
+.idea/
+.nicegui/
+docs/generated/
+*.pt
+*.onnx
+*.sql.gz
+*.zip
+mobile/tests/live-api-results.json

@@ -1,0 +1,14 @@
+services:
+  emqx:
+    image: ${ENOKI_EMQX_IMAGE:?Set ENOKI_EMQX_IMAGE to the approved EMQX image and tag}
+    restart: unless-stopped
+    ports:
+      - "${ENOKI_EMQX_BIND_IP:-127.0.0.1}:${ENOKI_EMQX_MQTT_PORT:-1883}:1883"
+      - "${ENOKI_EMQX_DASHBOARD_BIND_IP:-127.0.0.1}:${ENOKI_EMQX_DASHBOARD_PORT:-18083}:18083"
+    volumes:
+      - emqx-data:/opt/emqx/data
+      - emqx-log:/opt/emqx/log
+
+volumes:
+  emqx-data:
+  emqx-log:
