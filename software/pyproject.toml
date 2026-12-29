@@ -1,0 +1,43 @@
+[project]
+name = "mushroom-v2"
+version = "0.1.0"
+description = "菇智未来 Python 竞赛平台"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "nicegui>=2.20,<4",
+  "sqlalchemy>=2.0,<3",
+  "pymysql>=1.1,<2",
+  "cryptography>=44",
+  "httpx>=0.28,<1",
+  "python-multipart>=0.0.20",
+  "pillow>=11",
+  "pypdf>=5",
+  "python-docx>=1.1",
+  "jinja2>=3.1",
+  "llama-index-core>=0.12,<1",
+  "llama-index-embeddings-openai>=0.3,<1",
+  "alembic>=1.14",
+  "llama-index-embeddings-fastembed>=0.3,<1",
+  "fastembed>=0.7,<1",
+  "tzdata>=2025.1",
+  "opencv-python>=4.11,<5",
+  "llama-index-llms-ollama==0.12.0",
+  "llama-index-llms-openai-like==0.9.0",
+  "amqtt>=0.12.2",
+  "paho-mqtt>=2.2.0",
+  "pandas>=2.2,<4",
+  "numpy>=1.26,<3",
+  "qrcode>=8,<9",
+]
+[project.optional-dependencies]
+vision = ["ultralytics>=8.3,<9"]
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.25"]
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"
+default = true
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]

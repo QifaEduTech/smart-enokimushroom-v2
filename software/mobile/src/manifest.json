@@ -1,0 +1,13 @@
+{
+  "name": "菇智未来",
+  "appid": "",
+  "description": "智慧种植移动工作台",
+  "versionName": "1.1.0",
+  "versionCode": "110",
+  "vueVersion": "3",
+  "transformPx": false,
+  "uniStatistics": { "enable": false },
+  "app-plus": { "usingComponents": true },
+  "h5": { "title": "菇智未来 · 移动工作台", "router": { "mode": "hash", "base": "/mobile/" } },
+  "mp-weixin": { "appid": "", "setting": { "urlCheck": true } }
+}
